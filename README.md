@@ -1,6 +1,6 @@
 ## Hi, I'm Homer Mejia
 
-Full-stack developer and Computer Science student at Universidad Católica de Honduras (class of 2027), based in Tegucigalpa.
+Full-stack developer and Computer Science student at Universidad Católica de Honduras (expected graduation 2028), based in Tegucigalpa.
 
 I build software that runs in production: multi-tenant SaaS platforms, point-of-sale systems, and native mobile apps used by real businesses every day.
 
