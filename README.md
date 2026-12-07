@@ -4,9 +4,9 @@ Full-stack developer and Computer Science student at Universidad Católica de Ho
 
 I build software that runs in production: multi-tenant SaaS platforms, point-of-sale systems, and native mobile apps used by real businesses every day.
 
-**Open to software engineering internships (remote or on-site).** Bilingual: Spanish and English.
+**Open to software engineering internships, junior roles and consulting projects.** Remote, or relocating to the US or Europe. Bilingual: Spanish and English.
 
-[Portfolio](https://portfolio-hpaladas-projects.vercel.app) · [LinkedIn](https://linkedin.com/in/homer-mejia-26a39b375) · [Resume](https://portfolio-hpaladas-projects.vercel.app/Homer_Mejia_Resume.pdf)
+[Portfolio](https://portfolio-hpaladas-projects.vercel.app) · [LinkedIn](https://www.linkedin.com/in/homermejia) · [Resume](https://portfolio-hpaladas-projects.vercel.app/Homer_Mejia_Resume.pdf)
 
 ---
 
@@ -20,7 +20,7 @@ I build software that runs in production: multi-tenant SaaS platforms, point-of-
 | [Movie Review Sentiment Analysis](https://github.com/hpalada/movie-review-sentiment-analysis) | Desktop NLP app that classifies and scores reviews with an ensemble of trained models. | Python, scikit-learn, PyQt6 |
 | [Frijol Business Intelligence](https://github.com/hpalada/frijol-business-intelligence) | End-to-end BI solution: ETL pipeline and OLAP cubes. | SQL Server, SSIS, SSAS |
 
-**Currently building:** an AI voice receptionist for small businesses (Next.js, Twilio, Supabase) and native iOS and Android clients (SwiftUI, Kotlin).
+**Currently building:** [CleoDesk](https://cleodesk.com), an AI receptionist that answers calls, WhatsApp, Instagram, Messenger and email for small businesses, in English and Spanish. Web app (Next.js, Twilio, Supabase) plus native iOS, macOS and Android clients (SwiftUI, Kotlin).
 
 ---
 
@@ -31,4 +31,4 @@ I build software that runs in production: multi-tenant SaaS platforms, point-of-
 **Frontend & mobile:** React, Next.js, SwiftUI, Android
 **Infra:** Docker, Vercel, Railway, Git, Linux
 
-**Certifications:** Google IT Automation with Python, Microsoft T-SQL series, Cisco, and more ([full list](https://portfolio-hpaladas-projects.vercel.app)).
+**Certifications:** Google IT Automation with Python, Microsoft T-SQL series, Cisco, Anthropic (AI Fluency, Claude 101), and more ([full list](https://portfolio-hpaladas-projects.vercel.app)).
