@@ -20,7 +20,7 @@ I build software that runs in production: multi-tenant SaaS platforms, point-of-
 | [Movie Review Sentiment Analysis](https://github.com/hpalada/movie-review-sentiment-analysis) | Desktop NLP app that classifies and scores reviews with an ensemble of trained models. | Python, scikit-learn, PyQt6 |
 | [Frijol Business Intelligence](https://github.com/hpalada/frijol-business-intelligence) | End-to-end BI solution: ETL pipeline and OLAP cubes. | SQL Server, SSIS, SSAS |
 
-**Currently building:** [CleoDesk](https://cleodesk.com), an AI receptionist that answers calls, WhatsApp, Instagram, Messenger and email for small businesses, in English and Spanish. Web app (Next.js, Twilio, Supabase) plus native iOS, macOS and Android clients (SwiftUI, Kotlin).
+**Currently building:** [CleoDesk](https://cleodesk.com), an AI receptionist that answers calls, WhatsApp, Instagram, Messenger and email for small businesses, in English and Spanish. Web app (Next.js, Twilio, PostgreSQL) plus native iOS, macOS and Android clients (SwiftUI, Kotlin).
 
 ---
 
