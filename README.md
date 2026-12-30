@@ -6,7 +6,7 @@ I build software that runs in production: multi-tenant SaaS platforms, point-of-
 
 **Open to software engineering internships, junior roles and consulting projects.** Remote, or relocating to the US or Europe. Bilingual: Spanish and English.
 
-[Portfolio](https://portfolio-hpaladas-projects.vercel.app) · [LinkedIn](https://www.linkedin.com/in/homermejia) · [Resume](https://portfolio-hpaladas-projects.vercel.app/Homer_Mejia_Resume.pdf)
+[Portfolio](https://portfolio-delta-six-n7ogl6ptly.vercel.app) · [LinkedIn](https://www.linkedin.com/in/homermejia) · [Resume](https://portfolio-delta-six-n7ogl6ptly.vercel.app/Homer_Mejia_Resume.pdf)
 
 ---
 
@@ -31,4 +31,4 @@ I build software that runs in production: multi-tenant SaaS platforms, point-of-
 **Frontend & mobile:** React, Next.js, SwiftUI, Android
 **Infra:** Docker, Vercel, Railway, Git, Linux
 
-**Certifications:** Google IT Automation with Python, Microsoft T-SQL series, Cisco, Anthropic (AI Fluency, Claude 101), and more ([full list](https://portfolio-hpaladas-projects.vercel.app)).
+**Certifications:** Google IT Automation with Python, Microsoft T-SQL series, Cisco, Anthropic (AI Fluency, Claude 101), and more ([full list](https://portfolio-delta-six-n7ogl6ptly.vercel.app)).
